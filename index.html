@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NEXUS CYBORG — Where humanity meets machine. Step into the future of human enhancement and cybernetic technology.">
+    <title>NEXUS CYBORG — The Future Starts With You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Particle Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Scan Line Overlay -->
+    <div class="scanlines"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">[</span>
+                <span class="logo-text">NXS</span>
+                <span class="logo-bracket">]</span>
+                <span class="logo-sub">CYBORG</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero" class="nav-link active" data-section="hero">HOME</a></li>
+                <li><a href="#features" class="nav-link" data-section="features">EXPLORE</a></li>
+                <li><a href="#stats" class="nav-link" data-section="stats">STATS</a></li>
+                <li><a href="#testimonials" class="nav-link" data-section="testimonials">CREW</a></li>
+                <li><a href="#register" class="nav-link" data-section="register">JACK IN</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-grid-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span class="badge-text">SYSTEM ONLINE — v4.7.2</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="glitch-wrapper">
+                    <span class="glitch" data-text="BECOME">BECOME</span>
+                </span>
+                <span class="glitch-wrapper">
+                    <span class="glitch hero-accent" data-text="MORE">MORE</span>
+                </span>
+                <span class="glitch-wrapper">
+                    <span class="glitch" data-text="THAN">THAN</span>
+                </span>
+                <span class="glitch-wrapper">
+                    <span class="glitch hero-accent" data-text="HUMAN">HUMAN</span>
+                </span>
+            </h1>
+            <p class="hero-subtitle">
+                <span class="typed-text" id="typed-text"></span><span class="cursor-blink">|</span>
+            </p>
+            <div class="hero-buttons">
+                <a href="#features" class="btn btn-primary" id="btn-initialize">
+                    <span class="btn-glitch" data-text="EXPLORE">EXPLORE</span>
+                    <span class="btn-icon">&#9654;</span>
+                </a>
+                <a href="#stats" class="btn btn-outline" id="btn-diagnostics">
+                    <span>OUR STATS</span>
+                    <span class="btn-icon">&#9881;</span>
+                </a>
+            </div>
+            <div class="hero-stats-bar">
+                <div class="hero-stat-item">
+                    <span class="hero-stat-value" data-target="99.7">0</span><span class="hero-stat-unit">%</span>
+                    <span class="hero-stat-label">UPTIME</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat-item">
+                    <span class="hero-stat-value" data-target="2847">0</span>
+                    <span class="hero-stat-label">MEMBERS</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat-item">
+                    <span class="hero-stat-value" data-target="12">0</span><span class="hero-stat-unit">ms</span>
+                    <span class="hero-stat-label">RESPONSE</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" id="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>SCROLL</span>
+        </div>
+    </section>
+
+    <!-- Core Tech Section -->
+    <section class="core-tech" id="core-tech">
+        <div class="section-container">
+            <div class="core-tech-grid">
+                <div class="core-tech-content" data-anim="slide-left">
+                    <span class="section-tag">// THE_CORE</span>
+                    <h2 class="section-title">THE <span class="accent">NEXUS</span> CHIP</h2>
+                    <p class="section-desc" style="margin-left: 0;">Everything we do is powered by one tiny breakthrough: The Nexus Cortex Implant. It's a microscopic bionic chip that naturally syncs with your nervous system, acting as the seamless bridge between your biological body and your new cybernetic upgrades.</p>
+                    <ul class="core-tech-list">
+                        <li><span class="status-dot online"></span> Flawless Neural Sync</li>
+                        <li><span class="status-dot online"></span> Quantum-level Processing</li>
+                        <li><span class="status-dot online"></span> Bio-adaptive Nanotech</li>
+                    </ul>
+                </div>
+                <div class="core-tech-visual" data-anim="fade-up">
+                    <div class="bionic-chip-container">
+                        <div class="bionic-chip">
+                            <div class="chip-inner">
+                                <span class="chip-logo">NXS</span>
+                            </div>
+                            <div class="chip-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-container">
+            <div class="section-header" data-anim="fade-up">
+                <span class="section-tag">// WHAT_WE_OFFER</span>
+                <h2 class="section-title">OUR <span class="accent">TECH</span></h2>
+                <p class="section-desc">Cutting-edge tools and implants designed to push you beyond what's possible. Each one built for real people, for real results.</p>
+            </div>
+            <div class="features-grid">
+                <!-- Feature Card 1 -->
+                <div class="feature-card" data-tilt data-anim="fade-up">
+                    <div class="card-glow"></div>
+                    <div class="card-border"></div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>
+                                <circle cx="32" cy="32" r="16" stroke="currentColor" stroke-width="1.5"/>
+                                <circle cx="32" cy="32" r="6" fill="currentColor" opacity="0.6"/>
+                                <line x1="32" y1="4" x2="32" y2="16" stroke="currentColor" stroke-width="1.5"/>
+                                <line x1="32" y1="48" x2="32" y2="60" stroke="currentColor" stroke-width="1.5"/>
+                                <line x1="4" y1="32" x2="16" y2="32" stroke="currentColor" stroke-width="1.5"/>
+                                <line x1="48" y1="32" x2="60" y2="32" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                        </div>
+                        <div class="card-tag">VISION-01</div>
+                        <h3 class="card-title">ENHANCED SIGHT</h3>
+                        <p class="card-desc">See the world like never before — 360° awareness, heat signatures, and a heads-up display built right into your eyes.</p>
+                        <div class="card-footer">
+                            <span class="card-status"><span class="status-dot online"></span>AVAILABLE</span>
+                            <a href="#" class="card-link">LEARN MORE →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Feature Card 2 -->
+                <div class="feature-card" data-tilt data-anim="fade-up">
+                    <div class="card-glow"></div>
+                    <div class="card-border"></div>
+                    <div class="card-content">
+                        <div class="card-icon icon-purple">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M32 8L56 20V44L32 56L8 44V20L32 8Z" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M32 20L44 26V38L32 44L20 38V26L32 20Z" stroke="currentColor" stroke-width="1.5"/>
+                                <circle cx="32" cy="32" r="4" fill="currentColor" opacity="0.6"/>
+                                <line x1="32" y1="8" x2="32" y2="20" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+                                <line x1="56" y1="20" x2="44" y2="26" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+                                <line x1="8" y1="20" x2="20" y2="26" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+                            </svg>
+                        </div>
+                        <div class="card-tag">MIND-02</div>
+                        <h3 class="card-title">BRAIN BOOST</h3>
+                        <p class="card-desc">Think faster, remember everything. A co-processor that works alongside your brain — multitask like you were born for it.</p>
+                        <div class="card-footer">
+                            <span class="card-status"><span class="status-dot online"></span>AVAILABLE</span>
+                            <a href="#" class="card-link">LEARN MORE →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Feature Card 3 -->
+                <div class="feature-card" data-tilt data-anim="fade-up">
+                    <div class="card-glow"></div>
+                    <div class="card-border"></div>
+                    <div class="card-content">
+                        <div class="card-icon icon-red">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="12" y="12" width="40" height="40" rx="4" stroke="currentColor" stroke-width="1.5"/>
+                                <rect x="22" y="22" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                                <line x1="12" y1="32" x2="4" y2="32" stroke="currentColor" stroke-width="1.5"/>
+                                <line x1="60" y1="32" x2="52" y2="32" stroke="currentColor" stroke-width="1.5"/>
+                                <line x1="32" y1="12" x2="32" y2="4" stroke="currentColor" stroke-width="1.5"/>
+                                <line x1="32" y1="60" x2="32" y2="52" stroke="currentColor" stroke-width="1.5"/>
+                                <circle cx="32" cy="32" r="4" fill="currentColor" opacity="0.6"/>
+                            </svg>
+                        </div>
+                        <div class="card-tag">BODY-03</div>
+                        <h3 class="card-title">POWER FRAME</h3>
+                        <p class="card-desc">A lightweight exoskeleton that gives you 10x your natural strength. Lift more, run faster, and shrug off what used to hurt.</p>
+                        <div class="card-footer">
+                            <span class="card-status"><span class="status-dot beta"></span>COMING SOON</span>
+                            <a href="#" class="card-link">LEARN MORE →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Feature Card 4 -->
+                <div class="feature-card" data-tilt data-anim="fade-up">
+                    <div class="card-glow"></div>
+                    <div class="card-border"></div>
+                    <div class="card-content">
+                        <div class="card-icon icon-green">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M32 4C18.745 4 8 14.745 8 28C8 41.255 32 60 32 60C32 60 56 41.255 56 28C56 14.745 45.255 4 32 4Z" stroke="currentColor" stroke-width="1.5"/>
+                                <circle cx="32" cy="28" r="10" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M28 28L30 30L36 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="card-tag">HEAL-04</div>
+                        <h3 class="card-title">RAPID RECOVERY</h3>
+                        <p class="card-desc">Heal cuts, fractures, and injuries in hours instead of weeks. Nanobots work inside you, fixing damage before you even feel it.</p>
+                        <div class="card-footer">
+                            <span class="card-status"><span class="status-dot online"></span>AVAILABLE</span>
+                            <a href="#" class="card-link">LEARN MORE →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Feature Card 5 -->
+                <div class="feature-card" data-tilt data-anim="fade-up">
+                    <div class="card-glow"></div>
+                    <div class="card-border"></div>
+                    <div class="card-content">
+                        <div class="card-icon icon-orange">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.5" stroke-dasharray="8 4"/>
+                                <path d="M20 32C20 25.373 25.373 20 32 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M44 32C44 38.627 38.627 44 32 44" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="32" cy="32" r="4" fill="currentColor" opacity="0.6"/>
+                                <circle cx="32" cy="8" r="3" stroke="currentColor" stroke-width="1"/>
+                                <circle cx="32" cy="56" r="3" stroke="currentColor" stroke-width="1"/>
+                            </svg>
+                        </div>
+                        <div class="card-tag">SHIELD-05</div>
+                        <h3 class="card-title">MIND SHIELD</h3>
+                        <p class="card-desc">Keep your thoughts yours. Military-grade encryption protects your neural link from hackers, jammers, and digital threats.</p>
+                        <div class="card-footer">
+                            <span class="card-status"><span class="status-dot online"></span>AVAILABLE</span>
+                            <a href="#" class="card-link">LEARN MORE →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Feature Card 6 -->
+                <div class="feature-card" data-tilt data-anim="fade-up">
+                    <div class="card-glow"></div>
+                    <div class="card-border"></div>
+                    <div class="card-content">
+                        <div class="card-icon icon-white">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8 48L20 32L28 40L40 24L56 48" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="20" cy="16" r="6" stroke="currentColor" stroke-width="1.5"/>
+                                <line x1="20" y1="10" x2="20" y2="22" stroke="currentColor" stroke-width="1"/>
+                                <line x1="14" y1="16" x2="26" y2="16" stroke="currentColor" stroke-width="1"/>
+                            </svg>
+                        </div>
+                        <div class="card-tag">REFLEX-06</div>
+                        <h3 class="card-title">LIGHTNING REFLEXES</h3>
+                        <p class="card-desc">React before you even think. Time slows down in critical moments — catch what others miss and move before danger strikes.</p>
+                        <div class="card-footer">
+                            <span class="card-status"><span class="status-dot beta"></span>CLASSIFIED</span>
+                            <a href="#" class="card-link">LEARN MORE →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats" id="stats">
+        <div class="stats-bg-grid"></div>
+        <div class="section-container">
+            <div class="section-header" data-anim="fade-up">
+                <span class="section-tag">// BY_THE_NUMBERS</span>
+                <h2 class="section-title">HOW WE'RE <span class="accent">PERFORMING</span></h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card" data-anim="scale-up">
+                    <div class="stat-ring">
+                        <svg viewBox="0 0 120 120">
+                            <circle cx="60" cy="60" r="54" stroke="rgba(0,255,255,0.1)" stroke-width="4" fill="none"/>
+                            <circle cx="60" cy="60" r="54" stroke="url(#grad-cyan)" stroke-width="4" fill="none"
+                                    stroke-dasharray="339.29" stroke-dashoffset="339.29" stroke-linecap="round"
+                                    class="stat-ring-progress" data-progress="97"/>
+                        </svg>
+                        <span class="stat-ring-value"><span class="counter" data-target="97">0</span>%</span>
+                    </div>
+                    <h3 class="stat-label">LINK STABILITY</h3>
+                    <p class="stat-sub">Brain-to-machine connection</p>
+                </div>
+                <div class="stat-card" data-anim="scale-up">
+                    <div class="stat-ring">
+                        <svg viewBox="0 0 120 120">
+                            <circle cx="60" cy="60" r="54" stroke="rgba(189,147,249,0.1)" stroke-width="4" fill="none"/>
+                            <circle cx="60" cy="60" r="54" stroke="url(#grad-purple)" stroke-width="4" fill="none"
+                                    stroke-dasharray="339.29" stroke-dashoffset="339.29" stroke-linecap="round"
+                                    class="stat-ring-progress" data-progress="84"/>
+                        </svg>
+                        <span class="stat-ring-value"><span class="counter" data-target="84">0</span>%</span>
+                    </div>
+                    <h3 class="stat-label">POWER OUTPUT</h3>
+                    <p class="stat-sub">Energy across all implants</p>
+                </div>
+                <div class="stat-card" data-anim="scale-up">
+                    <div class="stat-ring">
+                        <svg viewBox="0 0 120 120">
+                            <circle cx="60" cy="60" r="54" stroke="rgba(255,85,85,0.1)" stroke-width="4" fill="none"/>
+                            <circle cx="60" cy="60" r="54" stroke="url(#grad-red)" stroke-width="4" fill="none"
+                                    stroke-dasharray="339.29" stroke-dashoffset="339.29" stroke-linecap="round"
+                                    class="stat-ring-progress" data-progress="92"/>
+                        </svg>
+                        <span class="stat-ring-value"><span class="counter" data-target="92">0</span>%</span>
+                    </div>
+                    <h3 class="stat-label">SYSTEM HEALTH</h3>
+                    <p class="stat-sub">Hardware running smoothly</p>
+                </div>
+                <div class="stat-card" data-anim="scale-up">
+                    <div class="stat-ring">
+                        <svg viewBox="0 0 120 120">
+                            <circle cx="60" cy="60" r="54" stroke="rgba(80,250,123,0.1)" stroke-width="4" fill="none"/>
+                            <circle cx="60" cy="60" r="54" stroke="url(#grad-green)" stroke-width="4" fill="none"
+                                    stroke-dasharray="339.29" stroke-dashoffset="339.29" stroke-linecap="round"
+                                    class="stat-ring-progress" data-progress="100"/>
+                        </svg>
+                        <span class="stat-ring-value"><span class="counter" data-target="100">0</span>%</span>
+                    </div>
+                    <h3 class="stat-label">SECURITY</h3>
+                    <p class="stat-sub">Fully protected, no breaches</p>
+                </div>
+            </div>
+        </div>
+        <!-- SVG Gradient Definitions -->
+        <svg style="position:absolute;width:0;height:0;">
+            <defs>
+                <linearGradient id="grad-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#00ffff"/>
+                    <stop offset="100%" style="stop-color:#0080ff"/>
+                </linearGradient>
+                <linearGradient id="grad-purple" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#bd93f9"/>
+                    <stop offset="100%" style="stop-color:#ff79c6"/>
+                </linearGradient>
+                <linearGradient id="grad-red" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#ff5555"/>
+                    <stop offset="100%" style="stop-color:#ffb86c"/>
+                </linearGradient>
+                <linearGradient id="grad-green" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#50fa7b"/>
+                    <stop offset="100%" style="stop-color:#00ffff"/>
+                </linearGradient>
+            </defs>
+        </svg>
+    </section>
+
+    <!-- Testimonials / Crew Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-container">
+            <div class="section-header" data-anim="fade-up">
+                <span class="section-tag">// REAL_PEOPLE</span>
+                <h2 class="section-title">HEAR FROM THE <span class="accent">CREW</span></h2>
+                <p class="section-desc">Real stories from people who took the leap and never looked back.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-anim="slide-left">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <div class="avatar-ring"></div>
+                            <span class="avatar-initials">KZ</span>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">KIRA ZHANG</h4>
+                            <span class="testimonial-role">FIELD AGENT — TIER-3</span>
+                        </div>
+                        <div class="testimonial-id">#NXS-0847</div>
+                    </div>
+                    <p class="testimonial-text">"The Enhanced Sight upgrade changed everything for me. I can read a room before I even walk in. It's not just seeing more — it's <span class="accent">knowing</span> more."</p>
+                    <div class="testimonial-footer">
+                        <span class="testimonial-date">2087.03.14</span>
+                        <span class="testimonial-rating">
+                            <span class="rating-bar" style="--fill: 95%"></span>
+                            SATISFACTION: 95%
+                        </span>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-anim="fade-up">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar avatar-purple">
+                            <div class="avatar-ring"></div>
+                            <span class="avatar-initials">MR</span>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">MARCUS REEVES</h4>
+                            <span class="testimonial-role">SURGEON — ALPHA DIVISION</span>
+                        </div>
+                        <div class="testimonial-id">#NXS-1204</div>
+                    </div>
+                    <p class="testimonial-text">"The Brain Boost lets me operate with precision I never thought possible. I can track every vital sign simultaneously. The future of medicine is <span class="accent">here</span>."</p>
+                    <div class="testimonial-footer">
+                        <span class="testimonial-date">2087.05.22</span>
+                        <span class="testimonial-rating">
+                            <span class="rating-bar" style="--fill: 98%"></span>
+                            SATISFACTION: 98%
+                        </span>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-anim="slide-right">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar avatar-red">
+                            <div class="avatar-ring"></div>
+                            <span class="avatar-initials">AV</span>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">ARIA VOLKOV</h4>
+                            <span class="testimonial-role">SECURITY LEAD — NEXUS CORE</span>
+                        </div>
+                        <div class="testimonial-id">#NXS-0331</div>
+                    </div>
+                    <p class="testimonial-text">"The Mind Shield saved my life — twice. Someone tried to hack into my neural stack during a mission. The shield held. I'm still <span class="accent">standing</span>. They're not."</p>
+                    <div class="testimonial-footer">
+                        <span class="testimonial-date">2087.07.09</span>
+                        <span class="testimonial-rating">
+                            <span class="rating-bar" style="--fill: 100%"></span>
+                            SATISFACTION: 100%
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section class="register" id="register">
+        <div class="cta-bg-effect"></div>
+        <div class="section-container">
+            <div class="register-content" data-anim="fade-up">
+                <span class="section-tag">// JACK_IN</span>
+                <h2 class="cta-title">READY TO <span class="glitch accent" data-text="JOIN">JOIN</span>?</h2>
+                <p class="cta-desc">Create your profile and become part of the Nexus crew. It only takes a minute — and it might change your life forever.</p>
+
+                <form class="register-form" id="register-form" data-anim="scale-up">
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label for="reg-first-name" class="form-label">FIRST NAME</label>
+                            <input type="text" id="reg-first-name" class="cyber-input" placeholder="e.g. Kira" required autocomplete="given-name">
+                        </div>
+                        <div class="form-field">
+                            <label for="reg-last-name" class="form-label">LAST NAME</label>
+                            <input type="text" id="reg-last-name" class="cyber-input" placeholder="e.g. Zhang" required autocomplete="family-name">
+                        </div>
+                        <div class="form-field">
+                            <label for="reg-email" class="form-label">EMAIL</label>
+                            <input type="email" id="reg-email" class="cyber-input" placeholder="you@example.com" required autocomplete="email">
+                        </div>
+                        <div class="form-field">
+                            <label for="reg-phone" class="form-label">PHONE</label>
+                            <input type="tel" id="reg-phone" class="cyber-input" placeholder="+1 (555) 000-0000" autocomplete="tel">
+                        </div>
+                        <div class="form-field form-field-full">
+                            <label for="reg-interest" class="form-label">WHAT INTERESTS YOU?</label>
+                            <select id="reg-interest" class="cyber-input cyber-select">
+                                <option value="" disabled selected>Pick one...</option>
+                                <option value="vision">Enhanced Sight</option>
+                                <option value="brain">Brain Boost</option>
+                                <option value="body">Power Frame</option>
+                                <option value="heal">Rapid Recovery</option>
+                                <option value="shield">Mind Shield</option>
+                                <option value="reflex">Lightning Reflexes</option>
+                                <option value="all">All of the above</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-register" id="btn-register">
+                        <span class="btn-glitch" data-text="JACK IN">JACK IN</span>
+                        <span class="btn-icon">⚡</span>
+                    </button>
+                    <div class="form-message" id="form-message"></div>
+                </form>
+
+                <p class="cta-disclaimer">By signing up, you agree to the Nexus Cyborg Terms of Service. Your data is encrypted with AES-512 quantum protocols — we take your privacy seriously.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-bracket">[</span>
+                        <span class="logo-text">NXS</span>
+                        <span class="logo-bracket">]</span>
+                        <span class="logo-sub">CYBORG</span>
+                    </a>
+                    <p class="footer-tagline">Pushing the boundaries of what people can do — with a little help from technology. Since 2071.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4 class="footer-heading">NAVIGATE</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#features">Explore</a></li>
+                        <li><a href="#stats">Stats</a></li>
+                        <li><a href="#testimonials">Crew</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4 class="footer-heading">RESOURCES</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Docs</a></li>
+                        <li><a href="#">API Access</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">System Status</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4 class="footer-heading">LEGAL</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Ethics & Safety</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2087 NEXUS CYBORG CORPORATION. ALL RIGHTS RESERVED.</p>
+                <p class="footer-version">SYSTEM BUILD: v4.7.2-STABLE | UPTIME: <span id="uptime">00:00:00</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
